@@ -1,3 +1,3 @@
-##My-Website
+# My-Website
 
-This is build for class interactive task and also for lab exercise 
+This website was built for a class interactive task and also for a lab exercise. 
